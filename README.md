@@ -9,4 +9,4 @@ My working repo for the **DataTalks.Club × Nebius** course
 * My starter credit was added to the wrong Nebius tenant, so I have to wait for after homework 2 to get Nebius AI Cloud credits again.
 * Therefore meanwhile for homework 1 and 2, I am not using Nebius, and will be using a chat LLM for these 2 homework submissions
 
-
+© All rights reserved.
